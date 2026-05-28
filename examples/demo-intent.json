@@ -1,0 +1,10 @@
+{
+  "id": "demo-arb-atomic",
+  "transactions": ["BASE64_SIGNED_TX_A", "BASE64_SIGNED_TX_B"],
+  "mode": "auto",
+  "atomic": true,
+  "priority": "urgent",
+  "maxTipLamports": 80000,
+  "memo": "Atomic two-leg settlement demo"
+}
+
